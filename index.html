@@ -1,158 +1,77 @@
 <!DOCTYPE html>
-2
 <html lang="de">
-3
 <head>
-4
   <meta charset="UTF-8">
-5
-
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-6
   <title>Models</title>
-7
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
-8
   <style>
-9
     * {
-10
       margin: 0;
-11
       padding: 0;
-12
       box-sizing: border-box;
-13
     }
-14
     html, body {
-15
       width: 100%;
-16
       height: 100%;
-17
       overflow: hidden;
-18
       font-family: system-ui, -apple-system, sans-serif;
-19
     }
-20
     body {
-21
-      /* Transparenz-Schachbrett wie in Photoshop/Blender */
-22
       background-color: #ffffff;
-23
       background-image: conic-gradient(
-24
         #cccccc 25%, #ffffff 0 50%, #cccccc 0 75%, #ffffff 0
-25
       );
-26
       background-size: 20px 20px;
-27
     }
-28
     section {
-29
       width: 100%;
-30
       height: 100vh;
-31
     }
-32
     model-viewer {
-33
       width: 100%;
-34
       height: 100%;
-35
       background-color: transparent;
-36
       --poster-color: transparent;
-37
       outline: none;
-38
     }
-39
     model-viewer::part(default-progress-bar) {
-40
       background: #222;
-41
       height: 3px;
-42
     }
-43
     .name {
-44
       position: fixed;
-45
       top: 20px;
-46
       right: 24px;
-47
       color: #666;
-48
       font-size: 13px;
-49
       letter-spacing: 0.04em;
-50
       pointer-events: none;
-51
       z-index: 10;
-52
     }
-53
   </style>
-54
 </head>
-55
 <body>
-56
 
-57
   <span class="name">Joshua Lieck</span>
-58
 
-59
   <section>
-60
     <model-viewer
-61
       src="model.glb"
-62
       alt="Stromkasten 3D Model"
-63
       camera-controls
-64
       touch-action="none"
-65
       disable-zoom
-66
       min-field-of-view="45deg"
-67
       max-field-of-view="45deg"
-68
       camera-orbit="30deg 75deg auto"
-69
       shadow-intensity="0"
-70
       exposure="1"
-71
       auto-rotate
-72
       auto-rotate-delay="3000"
-73
       rotation-per-second="15deg"
-74
     ></model-viewer>
-75
   </section>
-76
 
-77
 </body>
-78
 </html>
-79
